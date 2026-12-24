@@ -82,7 +82,7 @@ I'm not going to list out deficiencies and play doctor — that's not my lane. W
 
 ## What a Scalp Analysis Can Tell You
 
-When I sit down with a client for a scalp analysis, I'm looking at things that are genuinely hard to see on your own — the distribution of thinning, whether the hair is breaking mid-shaft or releasing at the root, what the scalp surface looks like, early signs of follicle miniaturization along the hairline or part. I'm also asking questions: What's been going on in your life? What's your diet like? What are you putting on your scalp?
+When I sit down with a client for a scalp analysis, I'm looking at things that are genuinely hard to see on your own — the distribution of thinning, whether the hair is breaking mid-shaft or releasing at the root, what the scalp surface looks like, early signs of follicle miniaturization along the hairline or part. I'm also asking questions: What's been going on in your life? What's your diet like? What are you putting on your scalp? (If you've never dug into what your shampoo actually contains, [how to read a shampoo label](/blog/2026/how-to-read-a-shampoo-label/) is a good place to start.)
 
 That conversation matters. A lot of clients have never had someone look closely at their scalp and talk through what they're seeing. It changes things.
 
@@ -169,7 +169,7 @@ Start with the basics. Look honestly at your stress levels, your diet, and your 
 
 I'll never claim to have all the answers — I'm always learning too. New research comes out, our understanding shifts, and what we knew five years ago isn't always what we know today. That's just how science works. But I'm a hair nerd through and through, and staying on top of this stuff is something I genuinely love doing. Growing alongside my clients is part of the job.
 
-If you want to sit down, talk through what you're seeing, and get a real look at your scalp — that's exactly what I'm here for. Book a scalp analysis at THE GILDED EDGE and let's figure out what's going on together.
+If you want to sit down, talk through what you're seeing, and get a real look at your scalp — that's exactly what I'm here for. [Book a scalp analysis at THE GILDED EDGE](https://www.vagaro.com/thegildededge) and let's figure out what's going on together.
 
 ---
 

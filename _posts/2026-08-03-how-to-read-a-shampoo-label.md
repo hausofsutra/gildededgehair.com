@@ -30,7 +30,7 @@ This matters because a shampoo can legally advertise "with argan oil" even if ar
 
 ## Ingredients Worth Avoiding (or at Least Understanding)
 
-**Sodium lauryl sulfate (SLS)** — the most common shampoo surfactant and also the harshest. Effective at removing oil, but it can disrupt the scalp's moisture barrier with daily use. Fine for an occasional clarifying wash, but not ideal for every day — especially for color-treated or dry hair.
+**Sodium lauryl sulfate (SLS)** — the most common shampoo surfactant and also the harshest. Effective at removing oil, but it can disrupt the scalp's moisture barrier with daily use. Fine for an occasional clarifying wash, but not ideal for every day — especially for color-treated or dry hair. If you're investing in color, [how you shampoo directly affects how long it lasts](/blog/2026/hair-color-fading-aftercare/).
 
 **Sodium laureth sulfate (SLES)** — a milder cousin of SLS, used in many mainstream shampoos. Gentler, but still worth noting if you have a sensitive scalp.
 
@@ -63,3 +63,5 @@ If you're in that cycle, try spacing washes out by one day and using a dry shamp
 - Beneficial ingredients need to appear in the first half of the list to matter
 - Silicones aren't the enemy, but budget for a monthly clarifying wash
 - Scalp health = hair health — your shampoo is the foundation
+
+If you're not sure what your hair actually needs, [book your next appointment at THE GILDED EDGE](https://www.vagaro.com/thegildededge) in West Seattle and we'll go through it together.

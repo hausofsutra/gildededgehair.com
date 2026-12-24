@@ -24,7 +24,7 @@ Understanding that one thing makes the rest of this easier to follow, because al
 
 Sulfates are the detergents in shampoo responsible for lather. They're effective cleaners, but they're aggressive — they lift the cuticle and strip both your natural oils and your color molecules in the process. For color-treated hair, they accelerate fading significantly.
 
-A sulfate-free shampoo cleans your hair without that aggressive action. It won't lather as dramatically, and that throws some people off at first. The lather is cosmetic — it doesn't do the cleaning. The cleaning happens regardless.
+A sulfate-free shampoo cleans your hair without that aggressive action. It won't lather as dramatically, and that throws some people off at first. The lather is cosmetic — it doesn't do the cleaning. The cleaning happens regardless. Not sure how to find a good one? [How to read a shampoo label](/blog/2026/how-to-read-a-shampoo-label/) breaks down exactly what ingredients to look for and what to avoid.
 
 If you're investing in color, a sulfate-free shampoo is non-negotiable. It's one of the simplest switches you can make and one of the most impactful.
 
@@ -92,4 +92,4 @@ The masks run $20–$25 and are made to order for your color. If you're a fashio
 
 ---
 
-Color maintenance doesn't have to be complicated. A sulfate-free shampoo, cooler rinse water, and knowing when to come back for a toner will take you most of the way there. The rest is just protecting what you've already put in. If you have questions about your specific color, I'm always happy to talk through it at your appointment.
+Color maintenance doesn't have to be complicated. A sulfate-free shampoo, cooler rinse water, and knowing when to come back for a toner will take you most of the way there. The rest is just protecting what you've already put in. If you have questions about your specific color, I'm always happy to talk through it — [book your color appointment at THE GILDED EDGE](https://www.vagaro.com/thegildededge) in West Seattle.
