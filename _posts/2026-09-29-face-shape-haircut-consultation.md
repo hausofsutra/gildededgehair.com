@@ -132,4 +132,4 @@ Face shape is a useful lens — not a limitation. Know yours, understand what it
 
 And when you come in for a consultation, come prepared. Bring your photos, be honest about your lifestyle, tell me your history, and ask questions. The more you bring to that conversation, the more I can bring back.
 
-If you're ready for your next cut, [book your appointment at THE GILDED EDGE](https://www.vagaro.com/thegildededge) in West Seattle. And if you want inspiration before you come in, our guide to [what styles are trending in Seattle right now](/blog/2027/mens-haircut-trends-2027-seattle/) is a good place to build your reference photos.
+If you're ready for your next cut, [book your appointment at THE GILDED EDGE](https://www.vagaro.com/thegildededge) in West Seattle. And if you want inspiration before you come in, our guide to [what styles are trending in Seattle right now](/blog/2026/mens-haircut-trends-2027-seattle/) is a good place to build your reference photos.

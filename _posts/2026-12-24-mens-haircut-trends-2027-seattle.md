@@ -3,7 +3,7 @@ layout: post
 title: "Men's Haircut Trends for 2027: What Seattle Guys Are Actually Asking For"
 description: "Skin fades are giving way to textured crops, low tapers, and longer styles in 2027. Here's what Seattle men are actually booking — and why a scissor cut makes the difference."
 category: "Cut & Style"
-date: 2027-01-06
+date: 2026-12-24
 ---
 
 The full skin fade had a good run. For years it was the default — walk into any barbershop in West Seattle, ask for a fade, walk out. But heading into 2027, that's shifting. Clients are coming in with photos, asking for something they can't quite name yet, and the styles they're pointing to have one thing in common: more length, more texture, and a lot less reliance on the clippers.
