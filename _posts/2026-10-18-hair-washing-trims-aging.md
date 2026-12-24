@@ -50,7 +50,7 @@ This is the part that surprises people the most, and I want to talk about it bec
 
 Hair is made primarily of a protein called keratin. Over time, the hair strand becomes more porous, loses some of its natural elasticity, and has a harder time holding on to moisture. You might notice it feels dryer than it used to, that color takes or fades differently, or that it seems more prone to breakage — all of this is the protein structure of the hair changing gradually with age. It's normal, and it's manageable once you know what you're looking at.
 
-The practical takeaway: the routine that worked for you ten years ago may not be what your hair needs now. Products that were fine before might not be giving it enough support anymore.
+The practical takeaway: the routine that worked for you ten years ago may not be what your hair needs now. Products that were fine before might not be giving it enough support anymore. Understanding what your shampoo is actually doing is a good starting point — [how to read a shampoo label](/blog/2026/how-to-read-a-shampoo-label/) breaks down what to look for and what to avoid.
 
 Hair needs both protein and moisture to stay healthy. A lot of people load up on moisturizing products without addressing the protein side. The result is hair that feels soft but limp, or that won't hold a style. Too much protein and not enough moisture goes the other way — hair that feels stiff and brittle. Getting that balance right is something I look at when a new client sits down, because it shifts as your hair changes over time.
 
@@ -64,7 +64,7 @@ The first is a deep conditioning treatment in the chair. This isn't the same as 
 
 The second is the **Amika Keratin Smooth Over treatment**. I get questions about this one a lot, especially from people who've looked into keratin treatments and either been put off by the price or worried about the process. Here's what I want you to know: this is a formaldehyde-free option. There's no harsh chemical processing, no flat-iron-only rule for weeks afterward, no permanently altering your curl pattern. What it does is smooth and repair using Amika's bonding technology — it reduces frizz, improves manageability, and restores shine without locking you into a specific styling method. For clients dealing with dryness, cumulative heat damage, or hair that's become harder to manage over time, this is one of my most-recommended treatments. If you've been curious about keratin but wanted a cleaner option, this is worth a conversation.
 
-If you're not sure which of these is right for you, that's what a consultation is for. Come in, tell me what's been going on, and we'll figure it out.
+If you're not sure which of these is right for you, [book your appointment at THE GILDED EDGE](https://www.vagaro.com/thegildededge) — come in, tell me what's been going on, and we'll figure it out.
 
 ---
 
@@ -72,4 +72,4 @@ If you're not sure which of these is right for you, that's what a consultation i
 
 Wash less than you think you need to. Condition your ends on the days in between, and get the order right — shampoo first, conditioner sits while you finish your shower, then rinse. Get a trim on a schedule that fits your hair and your life, not because someone said every six weeks, but because it fits what your hair is doing. And pay attention to how your hair changes over time — what worked before might not be what it needs now.
 
-If any of this is prompting a conversation, I'm at THE GILDED EDGE in West Seattle. Come in and let's talk about your hair.
+If any of this is prompting a conversation, [book your appointment at THE GILDED EDGE](https://www.vagaro.com/thegildededge) in West Seattle.

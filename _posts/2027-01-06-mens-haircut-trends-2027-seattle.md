@@ -48,11 +48,11 @@ If you're growing your hair out, you still need regular appointments. Not to sho
 
 You don't need the vocabulary. These three things are enough:
 
-- A photo of something you like, even if it's approximate
+- A photo of something you like, even if it's approximate — not sure what to look for? [How face shape factors into the right cut](/blog/2026/face-shape-haircut-consultation/) is a good place to start
 - What your hair does on its own — sits flat, gets big, has a natural wave
 - What's not working about your current cut
 
-That's enough for a real consultation. [Book a haircut or consultation at GILDED EDGE](https://www.vagaro.com/thegildededge) and I'll figure out the rest.
+That's enough. [Book your appointment at GILDED EDGE](https://www.vagaro.com/thegildededge) and I'll figure out the rest.
 
 ---
 
