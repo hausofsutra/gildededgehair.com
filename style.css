@@ -349,9 +349,9 @@ h3 { font-size: clamp(1.1rem,  3vw,  1.35rem);}
   background: none;
   border: none;
   cursor: pointer;
-  padding: 4px;
-  width: 28px;
-  height: 28px;
+  padding: 10px;
+  width: 44px;
+  height: 44px;
 }
 
 .nav__toggle span {

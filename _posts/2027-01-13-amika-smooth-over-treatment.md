@@ -44,7 +44,7 @@ That's not something a traditional keratin can offer.
 
 ## Side-by-Side
 
-<table class="comparison-table">
+<div class="comparison-table-wrap"><table class="comparison-table">
   <thead>
     <tr>
       <th></th>
@@ -89,7 +89,7 @@ That's not something a traditional keratin can offer.
       <td>Compatible with color-treated hair</td>
     </tr>
   </tbody>
-</table>
+</table></div>
 
 ---
 
