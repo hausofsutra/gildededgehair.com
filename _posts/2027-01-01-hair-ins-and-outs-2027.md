@@ -38,7 +38,7 @@ New year, new hair habits. Some of the things clients have been doing for years 
 <ul class="ins-outs">
   <li>
     <span class="tag tag--in">In</span>
-    <span class="item-text"><strong>Trimming even when you're growing it out.</strong> This is the one I have to explain the most. Growing your hair out doesn't mean avoiding the chair — it means coming in for shape and maintenance without losing length. Skipping trims while growing leads to split ends that travel up the shaft and cause breakage, which means you end up cutting more later. If you're working toward a longer style, <a href="/blog/2027/mens-haircut-trends-2027-seattle/">what's trending in 2027</a> is a good place to build your reference photos.</span>
+    <span class="item-text"><strong>Trimming even when you're growing it out.</strong> This is the one I have to explain the most. Growing your hair out doesn't mean avoiding the chair — it means coming in for shape and maintenance without losing length. Skipping trims while growing leads to split ends that travel up the shaft and cause breakage, which means you end up cutting more later. If you're working toward a longer style, <a href="/blog/2026/mens-haircut-trends-2027-seattle/">what's trending in 2027</a> is a good place to build your reference photos.</span>
   </li>
   <li>
     <span class="tag tag--in">In</span>
