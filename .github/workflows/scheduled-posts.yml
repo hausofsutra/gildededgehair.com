@@ -1,0 +1,25 @@
+name: Publish Scheduled Posts
+
+on:
+  schedule:
+    - cron: '0 10 1 1 *'    # January 1, 2027 at 10:00 UTC — Hair Ins and Outs of 2027
+    - cron: '0 10 13 1 *'   # January 13, 2027 at 10:00 UTC — Amika Smooth Over Treatment
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Trigger GitHub Pages rebuild
+        run: |
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git commit --allow-empty -m "chore: trigger Pages rebuild for scheduled post"
+          git push origin main
