@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://gildededgehair.com/blog/</loc>
-    <lastmod>2027-01-06</lastmod>
+    <lastmod>2027-01-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -45,6 +45,18 @@
   <url>
     <loc>https://gildededgehair.com/blog/2027/mens-haircut-trends-2027-seattle/</loc>
     <lastmod>2027-01-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gildededgehair.com/blog/2027/hair-ins-and-outs-2027/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://gildededgehair.com/blog/2027/amika-smooth-over-treatment/</loc>
+    <lastmod>2027-01-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
